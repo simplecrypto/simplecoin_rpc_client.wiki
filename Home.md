@@ -1,25 +1,25 @@
 Welcome to the simplecoin_rpc_client wiki!
 
 #Processing payments
-1 Log into simplecoin_multi virtualenv or docker
-1 cd /simplecoin_multi
-1 export SIMPLECOIN_CONFIG=/simplecoin_multi/defaults.toml (should put this in bashrc or something)
-1 create payouts from credits:
-   python manage.py scheduler create_payouts
-   this should probably be set in cron for several times daily or whatever
-1 exit simplecoin virtualenv/docker
-1 enter rpc_client virtualenv/docker
-1 cd /simplecoin_rpc_client
-1 python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f pull_payouts
-   not sure yet if you need a separate config for each currency... you do have to specify currency on the commandline
-1 at this point, the website shows "payout pending" for miners
-1 python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f send_payout
-   still listed as payout pending on website
-1 python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f associate_all
-* associates transaction id(s) with payments that have been processed.  
-* website now shows "Funds sent-Pending TX confirmation" and list a TX ID
-1 python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f confirm_trans
-* run this command a little while later.  at XX confirmations, the web server will report successful transaction has occurred (hopefully!)
+* Log into simplecoin_multi virtualenv or docker
+* cd /simplecoin_multi
+* export SIMPLECOIN_CONFIG=/simplecoin_multi/defaults.toml (should put this in bashrc or something)
+* create payouts from credits:
+   +python manage.py scheduler create_payouts
+   +this should probably be set in cron for several times daily or whatever
+* exit simplecoin virtualenv/docker
+* enter rpc_client virtualenv/docker
+* cd /simplecoin_rpc_client
+* python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f pull_payouts
+   +not sure yet if you need a separate config for each currency... you do have to specify currency on the commandline
+* at this point, the website shows "payout pending" for miners
+* python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f send_payout
+   +still listed as payout pending on website
+* python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f associate_all
+  +associates transaction id(s) with payments that have been processed.  
+  +website now shows "Funds sent-Pending TX confirmation" and list a TX ID
+* python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f confirm_trans
+  +run this command a little while later.  at XX confirmations, the web server will report successful transaction has occurred (hopefully!)
 -----
 
 #Other commands 
