@@ -11,8 +11,9 @@ Welcome to the simplecoin_rpc_client wiki!
 * python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f pull_payouts  (not sure yet if you need a separate config for each currency... you do have to specify currency on the commandline)
 * at this point, the website shows "payout pending" for miners
 * python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f send_payout (still listed as payout pending on website)
-* python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f associate_all (associates transaction id(s) with payments that have been processed .. website now shows "Funds sent-Pending TX confirmation" and list a TX ID)
+* python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f associate_all (associates transaction id(s) with payments that have been processed .. website now shows "Funds sent-Pending TX confirmation" and list a TX ID) 
 * python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f confirm_trans (run this command a little while later.  at XX confirmations, the web server will report successful transaction has occurred (hopefully!))
+
 -----
 
 #Other commands (I'm not sure if all these work): 
