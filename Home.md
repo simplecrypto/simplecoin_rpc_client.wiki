@@ -15,9 +15,8 @@ Welcome to the simplecoin_rpc_client wiki!
 * python simplecoin_rpc_client/manage.py -cl /MZC-config.yml -c MZC -f confirm_trans (run this command a little while later.  at XX confirmations, the web server will report successful transaction has occurred (hopefully!))
 -----
 
-#Other commands 
-I'm not sure if all these work
-	## python simplecoin_rpc_client/manage.py -cl /config.yml (-a simulate) -c CURRENCY -f 
+#Other commands (I'm not sure if all these work): 
+	* python simplecoin_rpc_client/manage.py -cl /config.yml (-a simulate) -c CURRENCY -f 
 
 	+ associate - not how this differs from associate_all
 	+ get_open_trade_requests
